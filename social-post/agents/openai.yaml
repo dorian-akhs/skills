@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social post"
+  short_description: "Create social posts with HTML review and source checks"
+  default_prompt: "Use $social-post to prepare platform-specific posts with an HTML preview for my review."
