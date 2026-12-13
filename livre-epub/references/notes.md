@@ -10,6 +10,12 @@ Dans `/home/dodo/pro-vault`, le point de départ est `2 References/<Titre du liv
 
 Les usages hors de ce vault suivent leur propre destination, sans imposer ces chemins ou métadonnées. L'autorisation de créer une nouvelle analyse n'autorise pas l'accès au vault personnel ni la réécriture d'une fiche existante.
 
+## Ancrage dans le vault
+
+1. Avant de rédiger, lire les documents d’agent applicables à la destination (par exemple les `AGENTS.md` du vault et du dossier) et les modèles ou conventions auxquels ils renvoient. Rechercher la fiche du livre par titre, auteur et alias, puis les fiches pertinentes pour ses sujets. Réutiliser leurs noms, alias et emplacements réels.
+2. Si une fiche du livre existe, utiliser cette fiche comme point d’entrée. Ajouter un lien explicite vers la synthèse ou le dossier dans la fiche et un lien de retour depuis la synthèse, conformément aux règles locales. Préserver le contenu et les métadonnées existants. Si un accord est requis pour modifier la fiche, proposer le lien exact et indiquer que cet accès reste à ajouter. Relier les chapitres aux fiches de concepts ou de projets quand le contenu le justifie et que le périmètre l’autorise.
+3. Avant de livrer, vérifier que les liens vers les notes existantes résolvent vers les bonnes fiches, que les liens entre synthèse et chapitres fonctionnent dans les deux sens et que le dossier se retrouve en partant de la fiche du livre. Contrôler aussi les liens vers les pièces jointes conservées. Distinguer les liens vers des concepts futurs autorisés par les conventions locales des liens qui devraient déjà fonctionner.
+
 ## Note principale
 
 - Identité du livre : titre, auteur, édition, langue, source locale et empreinte de l'EPUB. Les champs inconnus restent signalés comme inconnus.
