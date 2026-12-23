@@ -40,8 +40,16 @@ When the harness supports cross-provider agents, route workers as follows:
 | Role                                              | Model                               | Effort |
 | ------------------------------------------------- | ----------------------------------- | ------ |
 | Matt reviewer and its Standards and Spec children | GPT Sol (`gpt-6.1-sol`)             | high   |
-| Final structural reviewer                         | Claude Opus 5.5 (`claude-opus-5-5`) | high   |
+| Final structural reviewer                         | Latest available Claude Opus        | high   |
 | Repair handoff writer and repair executor         | GPT Sol (`gpt-6.1-sol`)             | high   |
+
+Resolve the latest Claude Opus model from the execution host's Claude model
+catalog at the start of each run. Use the provider's `opus` alias when the
+catalog shows it resolves to the latest available Opus. In Orca, read the
+`orca-cli` skill and use `orca agent models --agent claude` on the task
+worktree. Launch the structural reviewer in the same checkout with
+`orca agent launch --agent claude`, the resolved model and `--effort high`.
+Record the concrete model ID in `state.md`.
 
 Before the first dispatch, check the harness's provider, model, and effort
 capabilities. In T3 Code, use `orchestrator_capabilities`, then `delegate_task`

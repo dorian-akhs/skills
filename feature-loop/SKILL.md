@@ -74,7 +74,15 @@ harness can spawn agents on another provider:
 | ------------------------------------------------------------------------- | ----------------------------------- | ------ |
 | Implementer (step 2 or ticket workers) and repair executor                | GPT Sol (`gpt-6.1-sol`)             | high   |
 | Matt reviewer, its Standards and Spec children, and repair handoff writer | GPT Sol (`gpt-6.1-sol`)             | high   |
-| Final structural reviewer                                                 | Claude Opus 5.5 (`claude-opus-5-5`) | high   |
+| Final structural reviewer                                                 | Latest available Claude Opus        | high   |
+
+Resolve the latest Claude Opus model from the execution host's Claude model
+catalog at the start of each run. Use the provider's `opus` alias when the
+catalog shows it resolves to the latest available Opus. In Orca, read the
+`orca-cli` skill and use `orca agent models --agent claude` on the task
+worktree. Launch the structural reviewer in the same checkout with
+`orca agent launch --agent claude`, the resolved model and `--effort high`.
+Record the concrete model ID in `state.md`.
 
 During setup, before the first dispatch, check for cross-provider delegation:
 for example, T3 Code's `orchestrator_capabilities` reports
